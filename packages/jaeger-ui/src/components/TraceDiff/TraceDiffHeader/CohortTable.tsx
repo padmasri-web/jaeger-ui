@@ -118,7 +118,6 @@ const CohortTable: React.FC<Props> = ({ cohort, current, selection, selectTrace 
         <Column title="Spans" dataIndex={['data', 'spans', 'length']} key="spans" />
         <Column
           className="ub-tx-center"
-          dataIndex={['data', 'traceID']}
           data-testid="traceID"
           key="link"
           render={(_, record: FetchedTrace) => <TraceTimelineLink traceID={record.id} />}

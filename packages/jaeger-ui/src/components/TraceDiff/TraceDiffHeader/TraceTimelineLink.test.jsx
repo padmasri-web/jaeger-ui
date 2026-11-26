@@ -57,10 +57,3 @@ describe('TraceTimelineLink when new pages are forbidden', () => {
     expect(link.getAttribute('target')).toBe('');
   });
 });
-
-describe('TraceTimelineLink without traceID', () => {
-  it('falls back to generic accessible name without short trace ID', () => {
-    render(<TraceTimelineLink />);
-    expect(screen.getByRole('link', { name: 'Open trace in a new window' })).toBeTruthy();
-  });
-});

@@ -256,9 +256,9 @@ describe('CohortTable', () => {
     const traceLinks = within(container).getAllByTestId('trace-timeline-link');
     expect(traceLinks.length).toBe(cohort.length);
 
-    expect(traceLinks[0]).toHaveAttribute('data-trace-id', cohort[0].data.traceID);
-    expect(traceLinks[1]).toHaveAttribute('data-trace-id', cohort[1].data.traceID);
-    expect(traceLinks[2]).toHaveAttribute('data-trace-id', cohort[2].data.traceID);
+    expect(traceLinks[0]).toHaveAttribute('data-trace-id', cohort[0].id);
+    expect(traceLinks[1]).toHaveAttribute('data-trace-id', cohort[1].id);
+    expect(traceLinks[2]).toHaveAttribute('data-trace-id', cohort[2].id);
   });
 
   it('renders NEED_MORE_TRACES_MESSAGE if cohort is too small', () => {
